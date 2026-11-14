@@ -8,6 +8,10 @@
 
 </br>
 
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=richochetclementine1315&theme=merko)
+
+![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=richochetclementine1315&theme=merko&utcOffset=0)
+
 </div>
 
 <h2 align="center">Technologies I work with:</h2>
