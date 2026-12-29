@@ -9,6 +9,8 @@
 </br>
 
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=richochetclementine1315&theme=merko)
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=richochetclementine1315&radius=16&area=true&hide_border=false&hide_title=true&bg_color=232916&line=9ab846&point=c5e063&area_color=556b2f&color=d4e0b4&border_color=556b2f" height="300" alt="activity-graph graph" />
+
 
 ![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=richochetclementine1315&theme=merko&utcOffset=0)
 
